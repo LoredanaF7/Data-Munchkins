@@ -11,7 +11,7 @@ This project investigates the trade-offs between object detection accuracy and c
 The dataset is automatically extracted and downloaded from Google Drive using 'gdown'.
 
 ### Development Environment and Dependencies
-The project was implemented using Python in Google Colab with an NVIDIA T4 GPU.
+The project was originally implemented using Python in Google Colab with an NVIDIA T4 GPU. The complete notebook was also successfully tested using an NVIDIA L4 GPU. Either GPU can be used to execute the notebook, but training times and inference performance may vary depending on the hardware.
 Required libraries:
 - Ultralytics
 - PyTorch
@@ -35,7 +35,7 @@ Required libraries:
 1. Download `Data_Munchkins.ipynb` from this repository.
 2. Open the notebook
 3. Navigate to Runtime > Change runtime type.
-4. Select a GPU hardware accelerator.
+4. Select a GPU hardware accelerator. (T4 or L4)
 5. Execute the notebook cells sequentially.
 
 The original training experiments took approximately 27-28 minutes per model. Additional time is required for dataset preprocessing and the resolution ablation study. Execution time may vary depending on the hardware availability.
