@@ -40,6 +40,9 @@ Required libraries:
 
 The original training experiments took approximately 27-28 minutes per model. Additional time is required for dataset preprocessing and the resolution ablation study. Execution time may vary depending on the hardware availability.
 
+### Experimental Results
+The original experimental outputs created are available in the `results/` folder. This folder contains a PDF version of the completed Colab notebook. This includes the original tables and visualizations. The ablation study results are contained in the `results/ablation_study/` folder. 
+
 ### Limitations
 
 All experiments were conducted with Google Colab rather than directly on robotic hardware. Our results provide a comparative analysis of a model's performance and computational efficiency rather than direct measurements of a live real-world robotic usage.
